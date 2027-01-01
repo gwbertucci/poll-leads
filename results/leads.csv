@@ -1,0 +1,364 @@
+vote,country,date,kind,polls_from,days,pollsters,leader,leader_share,second,second_share,third,third_share,lead,first,margin,came_first,added_up
+DE-PARL-2013,Germany,2013-09-22,parliament,EOPaOD,1,7,CDU/CSU,39.43,SPD,26.29,Greens,9.71,13.143,CDU/CSU,15.8,yes,no
+DE-PARL-2013,Germany,2013-09-22,parliament,EOPaOD,7,7,CDU/CSU,39.86,SPD,25.86,Greens,10.79,14.0,CDU/CSU,15.8,yes,no
+DE-PARL-2013,Germany,2013-09-22,parliament,EOPaOD,30,7,CDU/CSU,40.29,SPD,24.5,Greens,12.93,15.786,CDU/CSU,15.8,yes,no
+DE-PARL-2013,Germany,2013-09-22,parliament,EOPaOD,60,7,CDU/CSU,40.29,SPD,25.21,Greens,13.36,15.071,CDU/CSU,15.8,yes,no
+DE-PARL-2013,Germany,2013-09-22,parliament,EOPaOD,90,7,CDU/CSU,40.43,SPD,25.14,Greens,14.0,15.286,CDU/CSU,15.8,yes,no
+NL-PARL-2017,Netherlands,2017-03-15,parliament,Wikipedia,1,5,VVD,16.53,Party for Freedom (PVV),15.07,Christian Democrats (CDA),12.8,1.467,VVD,8.2,yes,no
+NL-PARL-2017,Netherlands,2017-03-15,parliament,Wikipedia,7,5,VVD,17.07,Party for Freedom (PVV),16.4,Christian Democrats (CDA),12.27,0.667,VVD,8.2,yes,no
+NL-PARL-2017,Netherlands,2017-03-15,parliament,Wikipedia,30,5,Party for Freedom (PVV),20.27,VVD,15.73,Christian Democrats (CDA),10.93,4.533,VVD,-8.2,no,no
+NL-PARL-2017,Netherlands,2017-03-15,parliament,Wikipedia,90,4,Party for Freedom (PVV),21.5,VVD,16.67,D66,11.17,4.833,VVD,-8.2,no,no
+BG-PARL-2017,Bulgaria,2017-03-26,parliament,Wikipedia,1,9,GERB,29.49,BSP for Bulgaria,28.44,United Patriots,10.08,1.044,GERB,5.61,yes,no
+BG-PARL-2017,Bulgaria,2017-03-26,parliament,Wikipedia,7,6,GERB,29.88,BSP for Bulgaria,29.15,United Patriots,9.95,0.733,GERB,5.61,yes,no
+BG-PARL-2017,Bulgaria,2017-03-26,parliament,Wikipedia,30,3,GERB,30.07,BSP for Bulgaria,29.47,United Patriots,9.23,0.6,GERB,5.61,yes,no
+BG-PARL-2017,Bulgaria,2017-03-26,parliament,Wikipedia,60,3,GERB,33.63,BSP for Bulgaria,28.53,United Patriots,9.37,5.1,GERB,5.61,yes,no
+FR-PRES-2017,France,2017-04-23,president,Wikipedia,1,9,Emmanuel Macron,24.06,Marine Le Pen,22.06,François Fillon,19.33,2.0,Emmanuel Macron,2.71,yes,no
+FR-PRES-2017,France,2017-04-23,president,Wikipedia,7,9,Emmanuel Macron,23.33,Marine Le Pen,22.83,Jean-Luc Mélenchon,18.89,0.5,Emmanuel Macron,2.71,yes,no
+FR-PRES-2017,France,2017-04-23,president,Wikipedia,30,4,Emmanuel Macron,25.62,Marine Le Pen,25.0,François Fillon,18.0,0.625,Emmanuel Macron,2.71,yes,no
+FR-PRES-2017-R2,France,2017-05-07,"president, run-off",Wikipedia,1,8,Emmanuel Macron,61.06,Marine Le Pen,38.94,,,22.125,Emmanuel Macron,32.2,yes,no
+FR-PRES-2017-R2,France,2017-05-07,"president, run-off",Wikipedia,7,6,Emmanuel Macron,60.5,Marine Le Pen,39.5,,,21.0,Emmanuel Macron,32.2,yes,no
+MT-PARL-2017,Malta,2017-06-03,parliament,Wikipedia,1,3,Labour Party,51.93,Nationalist Party,46.57,Democratic Alternative,1.5,5.367,Labour Party,11.36,yes,no
+MT-PARL-2017,Malta,2017-06-03,parliament,Wikipedia,7,3,Labour Party,52.03,Nationalist Party,46.47,Democratic Alternative,1.5,5.567,Labour Party,11.36,yes,no
+GB-PARL-2017,Great Britain,2017-06-08,parliament,Wikipedia,1,11,Conservatives,43.36,Labour,36.64,Liberals,7.64,6.727,Conservatives,2.41,yes,no
+GB-PARL-2017,Great Britain,2017-06-08,parliament,Wikipedia,7,11,Conservatives,45.18,Labour,34.55,Liberals,7.73,10.636,Conservatives,2.41,yes,no
+GB-PARL-2017,Great Britain,2017-06-08,parliament,Wikipedia,30,10,Conservatives,47.3,Labour,27.9,Liberals,9.9,19.4,Conservatives,2.41,yes,no
+FR-PARL-2017,France,2017-06-11,parliament,Wikipedia,1,8,La République En Marche and MoDem,30.56,The Republicans and UDI,20.25,National Rally,17.5,10.312,La République En Marche and MoDem,13.53,yes,no
+FR-PARL-2017,France,2017-06-11,parliament,Wikipedia,7,7,La République En Marche and MoDem,31.29,The Republicans and UDI,19.43,National Rally,18.0,11.857,La République En Marche and MoDem,13.53,yes,no
+FR-PARL-2017,France,2017-06-11,parliament,Wikipedia,30,4,La République En Marche and MoDem,24.5,The Republicans and UDI,22.67,National Rally,20.5,1.833,La République En Marche and MoDem,13.53,yes,no
+NO-PARL-2017,Norway,2017-09-11,parliament,Wikipedia,1,8,Labour Party,26.86,Conservative Party,24.11,Progress Party,14.57,2.75,Labour Party,2.4,yes,no
+NO-PARL-2017,Norway,2017-09-11,parliament,Wikipedia,7,6,Labour Party,27.22,Conservative Party,23.87,Progress Party,14.85,3.35,Labour Party,2.4,yes,no
+NO-PARL-2017,Norway,2017-09-11,parliament,Wikipedia,30,4,Labour Party,30.0,Conservative Party,24.62,Progress Party,13.08,5.375,Labour Party,2.4,yes,no
+NO-PARL-2017,Norway,2017-09-11,parliament,Wikipedia,60,4,Labour Party,31.32,Conservative Party,22.88,Progress Party,13.35,8.45,Labour Party,2.4,yes,no
+NO-PARL-2017,Norway,2017-09-11,parliament,Wikipedia,90,4,Labour Party,31.25,Conservative Party,23.48,Progress Party,13.8,7.775,Labour Party,2.4,yes,no
+DE-PARL-2017,Germany,2017-09-24,parliament,EOPaOD,1,9,CDU/CSU,36.17,SPD,21.83,AfD,10.78,14.333,CDU/CSU,12.5,yes,no
+DE-PARL-2017,Germany,2017-09-24,parliament,EOPaOD,7,9,CDU/CSU,36.44,SPD,22.28,AfD,10.22,14.167,CDU/CSU,12.5,yes,no
+DE-PARL-2017,Germany,2017-09-24,parliament,EOPaOD,30,8,CDU/CSU,38.56,SPD,23.5,Free Democratic Party,8.75,15.062,CDU/CSU,12.5,yes,no
+DE-PARL-2017,Germany,2017-09-24,parliament,EOPaOD,60,9,CDU/CSU,38.89,SPD,24.11,PDS | The Left,8.83,14.778,CDU/CSU,12.5,yes,no
+DE-PARL-2017,Germany,2017-09-24,parliament,EOPaOD,90,8,CDU/CSU,38.44,SPD,24.5,PDS | The Left,9.06,13.938,CDU/CSU,12.5,yes,no
+AT-PARL-2017,Austria,2017-10-15,parliament,Wikipedia,1,5,People's Party (ÖVP),33.2,Freedom Party (FPÖ),25.8,Social Democrats (SPÖ),24.4,7.4,People's Party (ÖVP),4.6,yes,no
+AT-PARL-2017,Austria,2017-10-15,parliament,Wikipedia,7,6,People's Party (ÖVP),33.17,Freedom Party (FPÖ),25.67,Social Democrats (SPÖ),24.5,7.5,People's Party (ÖVP),4.6,yes,no
+AT-PARL-2017,Austria,2017-10-15,parliament,Wikipedia,30,5,People's Party (ÖVP),33.2,Social Democrats (SPÖ),24.4,Freedom Party (FPÖ),24.0,8.8,People's Party (ÖVP),4.6,yes,no
+AT-PARL-2017,Austria,2017-10-15,parliament,Wikipedia,60,5,People's Party (ÖVP),32.8,Social Democrats (SPÖ),24.8,Freedom Party (FPÖ),23.2,8.0,People's Party (ÖVP),4.6,yes,no
+AT-PARL-2017,Austria,2017-10-15,parliament,Wikipedia,90,6,People's Party (ÖVP),32.83,Social Democrats (SPÖ),25.5,Freedom Party (FPÖ),24.5,7.333,People's Party (ÖVP),4.6,yes,no
+CZ-PARL-2017,Czechia,2017-10-21,parliament,Wikipedia,1,4,ANO,25.78,Communist Party (KSČM),12.88,Social Democrats (ČSSD),12.55,12.9,ANO,18.32,yes,no
+CZ-PARL-2017,Czechia,2017-10-21,parliament,Wikipedia,7,4,ANO,26.28,Communist Party (KSČM),13.38,Social Democrats (ČSSD),12.8,12.9,ANO,18.32,yes,no
+CZ-PARL-2017,Czechia,2017-10-21,parliament,Wikipedia,90,4,ANO,30.0,Social Democrats (ČSSD),13.02,Communist Party (KSČM),11.52,16.975,ANO,18.32,yes,no
+SI-PRES-2017,Slovenia,2017-10-22,president,Wikipedia,1,3,Borut Pahor,51.53,Marjan Šarec,21.97,Romana Tomc,7.1,29.567,Borut Pahor,22.45,yes,no
+IS-PARL-2017,Iceland,2017-10-28,parliament,Wikipedia,1,4,Independence Party,23.52,Left-Green Movement,20.65,Social Democratic Alliance,14.1,2.875,Independence Party,8.3,yes,no
+IS-PARL-2017,Iceland,2017-10-28,parliament,Wikipedia,7,4,Left-Green Movement,23.15,Independence Party,22.45,Social Democratic Alliance,13.78,0.7,Independence Party,-8.3,no,no
+IS-PARL-2017,Iceland,2017-10-28,parliament,Wikipedia,30,4,Left-Green Movement,25.0,Independence Party,24.0,Pirate Party,11.5,1.0,Independence Party,-8.3,no,no
+CZ-PRES-2018,Czechia,2018-01-13,president,Wikipedia,1,4,Miloš Zeman,37.1,Jiří Drahoš,22.22,Michal Horáček,11.22,14.875,Miloš Zeman,11.96,yes,no
+CZ-PRES-2018,Czechia,2018-01-13,president,Wikipedia,7,3,Miloš Zeman,37.35,Jiří Drahoš,22.55,Mirek Topolánek,12.15,14.792,Miloš Zeman,11.96,yes,no
+CZ-PRES-2018-R2,Czechia,2018-01-27,"president, run-off",Wikipedia,1,4,Jiří Drahoš,51.22,Miloš Zeman,48.78,,,2.436,Miloš Zeman,-2.73,no,no
+CZ-PRES-2018-R2,Czechia,2018-01-27,"president, run-off",Wikipedia,7,3,Jiří Drahoš,50.97,Miloš Zeman,49.03,,,1.94,Miloš Zeman,-2.73,no,no
+CY-PRES-2018,Cyprus,2018-01-28,president,Wikipedia,1,5,Nicos Anastasiades,39.4,Stavros Malas,24.84,Nikolas Papadopoulos,24.0,14.557,Nicos Anastasiades,5.27,yes,no
+CY-PRES-2018,Cyprus,2018-01-28,president,Wikipedia,7,5,Nicos Anastasiades,39.4,Stavros Malas,24.84,Nikolas Papadopoulos,24.0,14.557,Nicos Anastasiades,5.27,yes,no
+CY-PRES-2018,Cyprus,2018-01-28,president,Wikipedia,30,4,Nicos Anastasiades,39.92,Nikolas Papadopoulos,23.61,Stavros Malas,23.27,16.309,Nicos Anastasiades,5.27,yes,no
+FI-PRES-2018,Finland,2018-01-28,president,Wikipedia,1,3,Sauli Niinistö,59.67,Pekka Haavisto,13.67,Paavo Väyrynen,6.67,46.0,Sauli Niinistö,50.24,yes,no
+FI-PRES-2018,Finland,2018-01-28,president,Wikipedia,7,3,Sauli Niinistö,66.0,Pekka Haavisto,12.0,Paavo Väyrynen,6.33,54.0,Sauli Niinistö,50.24,yes,no
+FI-PRES-2018,Finland,2018-01-28,president,Wikipedia,90,3,Sauli Niinistö,72.86,Pekka Haavisto,13.25,Laura Huhtasaari,3.64,59.612,Sauli Niinistö,50.24,yes,no
+IT-PARL-2018,Italy,2018-03-04,parliament,Wikipedia,1,14,Five Star Movement,27.59,Democratic Party,22.74,Go Italy -- The People of Freedom,16.55,4.85,Five Star Movement,13.92,yes,no
+IT-PARL-2018,Italy,2018-03-04,parliament,Wikipedia,7,14,Five Star Movement,27.59,Democratic Party,22.74,Go Italy -- The People of Freedom,16.55,4.85,Five Star Movement,13.92,yes,no
+IT-PARL-2018,Italy,2018-03-04,parliament,Wikipedia,30,11,Five Star Movement,28.07,Democratic Party,23.5,Go Italy -- The People of Freedom,16.44,4.573,Five Star Movement,13.92,yes,no
+IT-PARL-2018,Italy,2018-03-04,parliament,Wikipedia,60,12,Five Star Movement,27.82,Democratic Party,23.99,Go Italy -- The People of Freedom,15.81,3.833,Five Star Movement,13.92,yes,no
+IT-PARL-2018,Italy,2018-03-04,parliament,Wikipedia,90,7,Five Star Movement,26.81,Democratic Party,24.81,Go Italy -- The People of Freedom,15.63,2.0,Five Star Movement,13.92,yes,no
+HU-PARL-2018,Hungary,2018-04-08,parliament,EOPaOD,1,6,Fidesz–KDNP,47.0,Jobbik,19.17,Magyar Szocialista Párt–Párbeszéd,14.33,27.833,Fidesz–KDNP,30.21,yes,no
+HU-PARL-2018,Hungary,2018-04-08,parliament,EOPaOD,7,6,Fidesz–KDNP,48.5,Jobbik,18.5,Magyar Szocialista Párt–Párbeszéd,13.83,30.0,Fidesz–KDNP,30.21,yes,no
+HU-PARL-2018,Hungary,2018-04-08,parliament,EOPaOD,30,6,Fidesz–KDNP,52.33,Jobbik,16.5,Magyar Szocialista Párt–Párbeszéd,12.67,35.833,Fidesz–KDNP,30.21,yes,no
+SI-PARL-2018,Slovenia,2018-06-03,parliament,Wikipedia,1,4,Slovenian Democratic Party (SDS),26.81,List of Marjan Šarec (LMŠ),13.41,Social Democrats (SD),11.41,13.396,Slovenian Democratic Party (SDS),12.32,yes,no
+SI-PARL-2018,Slovenia,2018-06-03,parliament,Wikipedia,7,5,Slovenian Democratic Party (SDS),23.23,List of Marjan Šarec (LMŠ),14.92,Social Democrats (SD),12.02,8.312,Slovenian Democratic Party (SDS),12.32,yes,no
+SI-PARL-2018,Slovenia,2018-06-03,parliament,Wikipedia,60,3,List of Marjan Šarec (LMŠ),21.69,Slovenian Democratic Party (SDS),20.05,Social Democrats (SD),17.2,1.647,Slovenian Democratic Party (SDS),-12.32,no,no
+SE-PARL-2018,Sweden,2018-09-09,parliament,Wikipedia,1,8,Social Democrats,24.49,Sweden Democrats,19.18,Moderate Party,17.58,5.312,Social Democrats,8.42,yes,no
+SE-PARL-2018,Sweden,2018-09-09,parliament,Wikipedia,7,8,Social Democrats,23.96,Sweden Democrats,20.08,Moderate Party,17.61,3.887,Social Democrats,8.42,yes,no
+SE-PARL-2018,Sweden,2018-09-09,parliament,Wikipedia,30,4,Social Democrats,23.9,Sweden Democrats,21.7,Moderate Party,19.58,2.2,Social Democrats,8.42,yes,no
+SE-PARL-2018,Sweden,2018-09-09,parliament,Wikipedia,60,4,Social Democrats,23.88,Sweden Democrats,22.38,Moderate Party,19.6,1.5,Social Democrats,8.42,yes,no
+SE-PARL-2018,Sweden,2018-09-09,parliament,Wikipedia,90,6,Social Democrats,24.23,Sweden Democrats,21.17,Moderate Party,20.78,3.067,Social Democrats,8.42,yes,no
+IE-PRES-2018,Ireland,2018-10-26,president,Wikipedia,1,3,Michael D. Higgins,68.33,Seán Gallagher,12.33,Liadh Ní Riada,7.67,56.0,Michael D. Higgins,32.56,yes,no
+IE-PRES-2018,Ireland,2018-10-26,president,Wikipedia,7,3,Michael D. Higgins,68.33,Seán Gallagher,12.33,Liadh Ní Riada,7.67,56.0,Michael D. Higgins,32.56,yes,no
+EE-PARL-2019,Estonia,2019-03-03,parliament,EOPaOD,1,4,Reform Party,26.52,Centre Party,24.0,Conservative People's Party (EKRE),17.77,2.525,Reform Party,5.8,yes,no
+EE-PARL-2019,Estonia,2019-03-03,parliament,EOPaOD,7,4,Reform Party,26.6,Centre Party,24.52,Conservative People's Party (EKRE),17.88,2.075,Reform Party,5.8,yes,no
+EE-PARL-2019,Estonia,2019-03-03,parliament,EOPaOD,30,3,Centre Party,28.23,Reform Party,26.13,Conservative People's Party (EKRE),18.13,2.1,Reform Party,-5.8,no,no
+SK-PRES-2019,Slovakia,2019-03-16,president,Wikipedia,1,5,Zuzana Čaputová,35.85,Maroš Šefčovič,18.87,Štefan Harabin,12.05,16.977,Zuzana Čaputová,21.91,yes,no
+SK-PRES-2019,Slovakia,2019-03-16,president,Wikipedia,7,6,Zuzana Čaputová,34.53,Maroš Šefčovič,21.26,Štefan Harabin,11.51,13.271,Zuzana Čaputová,21.91,yes,no
+SK-PRES-2019,Slovakia,2019-03-16,president,Wikipedia,30,3,Maroš Šefčovič,17.35,Robert Mistrík,16.76,Zuzana Čaputová,13.42,0.592,Zuzana Čaputová,-21.91,no,no
+FI-PARL-2019,Finland,2019-04-14,parliament,EOPaOD,1,3,Social Democrats (SDP),19.4,National Coalition Party,16.8,Finnish Party | True Finns,14.9,2.6,Social Democrats (SDP),0.2,yes,no
+ES-PARL-2019-04,Spain,2019-04-28,parliament,EOPaOD,1,13,Socialist Party (PSOE),29.25,People's Party (PP),20.45,Citizens -- Party of the Citizenry,14.59,8.792,Socialist Party (PSOE),11.98,yes,no
+ES-PARL-2019-04,Spain,2019-04-28,parliament,EOPaOD,7,15,Socialist Party (PSOE),29.42,People's Party (PP),20.25,Citizens -- Party of the Citizenry,14.76,9.173,Socialist Party (PSOE),11.98,yes,no
+ES-PARL-2019-04,Spain,2019-04-28,parliament,EOPaOD,30,12,Socialist Party (PSOE),28.37,People's Party (PP),19.8,Citizens -- Party of the Citizenry,16.24,8.567,Socialist Party (PSOE),11.98,yes,no
+ES-PARL-2019-04,Spain,2019-04-28,parliament,EOPaOD,60,10,Socialist Party (PSOE),26.12,People's Party (PP),20.62,Citizens -- Party of the Citizenry,16.91,5.5,Socialist Party (PSOE),11.98,yes,no
+ES-PARL-2019-04,Spain,2019-04-28,parliament,EOPaOD,90,8,Socialist Party (PSOE),24.74,People's Party (PP),20.88,Citizens -- Party of the Citizenry,18.75,3.862,Socialist Party (PSOE),11.98,yes,no
+DK-PARL-2019,Denmark,2019-06-05,parliament,EOPaOD,1,6,Social Democrats,27.65,Venstre,19.33,Danish People's Party,10.23,8.317,Social Democrats,2.51,yes,no
+DK-PARL-2019,Denmark,2019-06-05,parliament,EOPaOD,7,6,Social Democrats,27.8,Venstre,18.12,Danish People's Party,11.1,9.683,Social Democrats,2.51,yes,no
+DK-PARL-2019,Denmark,2019-06-05,parliament,EOPaOD,60,4,Social Democrats,29.32,Venstre,17.1,Danish People's Party,14.82,12.225,Social Democrats,2.51,yes,no
+GR-PARL-2019,Greece,2019-07-07,parliament,EOPaOD,1,10,New Democracy,39.1,SYRIZA,27.66,Movement for Change (KINAL),7.47,11.44,New Democracy,8.32,yes,no
+GR-PARL-2019,Greece,2019-07-07,parliament,EOPaOD,7,8,New Democracy,38.99,SYRIZA,28.36,Movement for Change (KINAL),7.69,10.625,New Democracy,8.32,yes,no
+GR-PARL-2019,Greece,2019-07-07,parliament,EOPaOD,90,5,New Democracy,36.84,SYRIZA,25.94,Movement for Change (KINAL),8.32,10.9,New Democracy,8.32,yes,no
+AT-PARL-2019,Austria,2019-09-29,parliament,EOPaOD,1,6,People's Party (ÖVP),33.67,Social Democrats (SPÖ),21.67,Freedom Party (FPÖ),21.0,12.0,People's Party (ÖVP),16.3,yes,no
+AT-PARL-2019,Austria,2019-09-29,parliament,EOPaOD,7,6,People's Party (ÖVP),33.83,Social Democrats (SPÖ),21.67,Freedom Party (FPÖ),21.0,12.167,People's Party (ÖVP),16.3,yes,no
+AT-PARL-2019,Austria,2019-09-29,parliament,EOPaOD,30,3,People's Party (ÖVP),34.0,Social Democrats (SPÖ),21.0,Freedom Party (FPÖ),20.67,13.0,People's Party (ÖVP),16.3,yes,no
+PT-PARL-2019,Portugal,2019-10-06,parliament,EOPaOD,1,6,Socialist Party (PS),37.08,Social Democratic Party (PSD),27.37,Bloc of the Left,9.7,9.717,Socialist Party (PS),9.02,yes,no
+PT-PARL-2019,Portugal,2019-10-06,parliament,EOPaOD,7,4,Socialist Party (PS),37.67,Social Democratic Party (PSD),24.62,Bloc of the Left,10.18,13.05,Socialist Party (PS),9.02,yes,no
+PL-PARL-2019,Poland,2019-10-13,parliament,EOPaOD,1,9,Law and Justice (PiS) and allies,45.22,Civic Coalition (KO),25.34,The Left (Lewica),13.06,19.878,Law and Justice (PiS) and allies,16.19,yes,no
+PL-PARL-2019,Poland,2019-10-13,parliament,EOPaOD,7,9,Law and Justice (PiS) and allies,45.11,Civic Coalition (KO),26.68,The Left (Lewica),11.46,18.433,Law and Justice (PiS) and allies,16.19,yes,no
+PL-PARL-2019,Poland,2019-10-13,parliament,EOPaOD,30,9,Law and Justice (PiS) and allies,43.83,Civic Coalition (KO),26.01,The Left (Lewica),12.13,17.822,Law and Justice (PiS) and allies,16.19,yes,no
+PL-PARL-2019,Poland,2019-10-13,parliament,EOPaOD,60,4,Law and Justice (PiS) and allies,43.75,Civic Coalition (KO),27.78,The Left (Lewica),12.65,15.975,Law and Justice (PiS) and allies,16.19,yes,yes
+PL-PARL-2019,Poland,2019-10-13,parliament,EOPaOD,90,3,Law and Justice (PiS) and allies,44.1,Civic Coalition (KO),25.47,The Left (Lewica),10.6,18.633,Law and Justice (PiS) and allies,16.19,yes,yes
+ES-PARL-2019-11,Spain,2019-11-10,parliament,EOPaOD,1,17,Socialist Party (PSOE),27.25,People's Party (PP),21.04,Voice,13.12,6.212,Socialist Party (PSOE),7.19,yes,no
+ES-PARL-2019-11,Spain,2019-11-10,parliament,EOPaOD,7,13,Socialist Party (PSOE),27.09,People's Party (PP),21.06,Voice,13.05,6.031,Socialist Party (PSOE),7.19,yes,no
+ES-PARL-2019-11,Spain,2019-11-10,parliament,EOPaOD,30,13,Socialist Party (PSOE),28.07,People's Party (PP),20.8,United We Can,12.82,7.269,Socialist Party (PSOE),7.19,yes,no
+ES-PARL-2019-11,Spain,2019-11-10,parliament,EOPaOD,60,6,Socialist Party (PSOE),31.23,People's Party (PP),19.57,United We Can,13.67,11.667,Socialist Party (PSOE),7.19,yes,no
+ES-PARL-2019-11,Spain,2019-11-10,parliament,EOPaOD,90,3,Socialist Party (PSOE),30.53,People's Party (PP),18.53,Citizens -- Party of the Citizenry,15.13,12.0,Socialist Party (PSOE),7.19,yes,no
+RO-PRES-2019,Romania,2019-11-10,president,Wikipedia,1,7,Klaus Iohannis,40.69,Viorica Dăncilă,20.51,Dan Barna,13.13,20.171,Klaus Iohannis,15.56,yes,no
+RO-PRES-2019,Romania,2019-11-10,president,Wikipedia,7,7,Klaus Iohannis,40.56,Viorica Dăncilă,18.77,Dan Barna,13.04,21.786,Klaus Iohannis,15.56,yes,no
+RO-PRES-2019,Romania,2019-11-10,president,Wikipedia,30,4,Klaus Iohannis,42.2,Viorica Dăncilă,18.2,Dan Barna,17.23,24.0,Klaus Iohannis,15.56,yes,no
+GB-PARL-2019,Great Britain,2019-12-12,parliament,EOPaOD,1,11,Conservatives,43.45,Labour,32.73,Liberals,12.64,10.727,Conservatives,11.83,yes,no
+GB-PARL-2019,Great Britain,2019-12-12,parliament,EOPaOD,7,10,Conservatives,42.8,Labour,32.3,Liberals,13.3,10.5,Conservatives,11.83,yes,no
+GB-PARL-2019,Great Britain,2019-12-12,parliament,EOPaOD,30,10,Conservatives,38.5,Labour,28.4,Liberals,16.2,10.1,Conservatives,11.83,yes,no
+GB-PARL-2019,Great Britain,2019-12-12,parliament,EOPaOD,60,6,Conservatives,32.83,Labour,25.33,Liberals,18.67,7.5,Conservatives,11.83,yes,no
+GB-PARL-2019,Great Britain,2019-12-12,parliament,EOPaOD,90,8,Conservatives,32.38,Labour,25.88,Liberals,18.0,6.5,Conservatives,11.83,yes,no
+HR-PRES-2019,Croatia,2019-12-22,president,Wikipedia,1,3,Kolinda Grabar-Kitarović,29.5,Zoran Milanović,27.93,Miroslav Škoro,24.65,1.57,Zoran Milanović,-2.93,no,no
+HR-PRES-2019,Croatia,2019-12-22,president,Wikipedia,7,3,Kolinda Grabar-Kitarović,28.41,Zoran Milanović,27.07,Miroslav Škoro,24.13,1.338,Zoran Milanović,-2.93,no,no
+IE-PARL-2020,Ireland,2020-02-08,parliament,Wikipedia,1,5,Fianna Fáil,23.8,Sinn Féin,23.0,Fine Gael,19.8,0.8,Sinn Féin,-2.35,no,no
+IE-PARL-2020,Ireland,2020-02-08,parliament,Wikipedia,7,5,Fianna Fáil,26.2,Fine Gael,21.0,Sinn Féin,21.0,5.2,Sinn Féin,-2.35,no,no
+SK-PARL-2020,Slovakia,2020-02-29,parliament,Wikipedia,1,3,Smer,16.5,OĽaNO and allies,15.97,People's Party Our Slovakia (ĽSNS),10.77,0.533,OĽaNO and allies,-6.73,no,no
+SK-PARL-2020,Slovakia,2020-02-29,parliament,Wikipedia,7,3,Smer,17.03,OĽaNO and allies,15.07,People's Party Our Slovakia (ĽSNS),10.97,1.967,OĽaNO and allies,-6.73,no,no
+SK-PARL-2020,Slovakia,2020-02-29,parliament,Wikipedia,30,3,Smer,17.4,People's Party Our Slovakia (ĽSNS),12.07,For the People,10.17,5.333,OĽaNO and allies,-6.73,no,no
+PL-PRES-2020,Poland,2020-06-28,president,Wikipedia,1,10,Andrzej Duda,42.33,Rafał Trzaskowski,28.87,Szymon Hołownia,12.02,13.452,Andrzej Duda,13.04,yes,no
+PL-PRES-2020,Poland,2020-06-28,president,Wikipedia,7,10,Andrzej Duda,43.24,Rafał Trzaskowski,29.06,Szymon Hołownia,11.31,14.18,Andrzej Duda,13.04,yes,no
+PL-PRES-2020,Poland,2020-06-28,president,Wikipedia,30,9,Andrzej Duda,43.75,Rafał Trzaskowski,20.92,Szymon Hołownia,16.43,22.827,Andrzej Duda,13.04,yes,no
+PL-PRES-2020,Poland,2020-06-28,president,Wikipedia,60,5,Andrzej Duda,58.87,Szymon Hołownia,11.26,Władysław Kosiniak-Kamysz,10.92,47.601,Andrzej Duda,13.04,yes,no
+PL-PRES-2020,Poland,2020-06-28,president,Wikipedia,90,8,Andrzej Duda,53.12,Władysław Kosiniak-Kamysz,9.97,Robert Biedroń,8.1,43.147,Andrzej Duda,13.04,yes,no
+PL-PRES-2020-R2,Poland,2020-07-12,"president, run-off",Wikipedia,1,10,Andrzej Duda,50.27,Rafał Trzaskowski,49.73,,,0.543,Andrzej Duda,2.06,yes,no
+PL-PRES-2020-R2,Poland,2020-07-12,"president, run-off",Wikipedia,7,6,Andrzej Duda,50.51,Rafał Trzaskowski,49.49,,,1.017,Andrzej Duda,2.06,yes,no
+RO-PARL-2020,Romania,2020-12-06,parliament,EOPaOD,1,6,National Liberal Party (PNL),30.83,Social Democratic Party (PSD),27.65,"Save Romania Union | Party of Liberty, Unity and Solidarity",15.58,3.183,Social Democratic Party (PSD),-3.71,no,no
+RO-PARL-2020,Romania,2020-12-06,parliament,EOPaOD,7,4,National Liberal Party (PNL),30.75,Social Democratic Party (PSD),25.48,"Save Romania Union | Party of Liberty, Unity and Solidarity",15.88,5.275,Social Democratic Party (PSD),-3.71,no,no
+PT-PRES-2021,Portugal,2021-01-24,president,EOPaOD,1,6,Marcelo Rebelo de Sousa,61.2,Ana Gomes,13.22,Ventura,10.12,47.983,Marcelo Rebelo de Sousa,47.71,yes,no
+PT-PRES-2021,Portugal,2021-01-24,president,EOPaOD,7,5,Marcelo Rebelo de Sousa,61.78,Ana Gomes,12.9,Ventura,10.06,48.88,Marcelo Rebelo de Sousa,47.71,yes,no
+PT-PRES-2021,Portugal,2021-01-24,president,EOPaOD,30,5,Marcelo Rebelo de Sousa,63.66,Ana Gomes,12.94,Ventura,9.62,50.72,Marcelo Rebelo de Sousa,47.71,yes,no
+NL-PARL-2021,Netherlands,2021-03-17,parliament,Wikipedia,1,4,VVD,24.33,Party for Freedom (PVV),13.5,Christian Democrats (CDA),11.5,10.833,VVD,6.85,yes,no
+NL-PARL-2021,Netherlands,2021-03-17,parliament,Wikipedia,7,4,VVD,24.33,Party for Freedom (PVV),13.5,Christian Democrats (CDA),11.5,10.833,VVD,6.85,yes,no
+NL-PARL-2021,Netherlands,2021-03-17,parliament,Wikipedia,30,4,VVD,26.67,Party for Freedom (PVV),13.33,Christian Democrats (CDA),12.5,13.333,VVD,6.85,yes,no
+BG-PARL-2021-04,Bulgaria,2021-04-04,parliament,EOPaOD,1,10,GERB,27.9,Socialist Party (BSP),21.93,There Is Such a People (ITN),13.54,5.97,GERB,8.4,yes,no
+BG-PARL-2021-04,Bulgaria,2021-04-04,parliament,EOPaOD,7,5,GERB,28.42,Socialist Party (BSP),22.72,There Is Such a People (ITN),13.18,5.7,GERB,8.4,yes,no
+BG-PARL-2021-04,Bulgaria,2021-04-04,parliament,EOPaOD,30,7,GERB,27.21,Socialist Party (BSP),23.01,There Is Such a People (ITN),14.49,4.2,GERB,8.4,yes,no
+BG-PARL-2021-04,Bulgaria,2021-04-04,parliament,EOPaOD,60,4,GERB,27.22,Socialist Party (BSP),23.02,There Is Such a People (ITN),14.15,4.2,GERB,8.4,yes,no
+CY-PARL-2021,Cyprus,2021-05-30,parliament,EOPaOD,1,7,Democratic Rally (DISY),25.91,AKEL,23.6,Democratic Party,12.59,2.314,Democratic Rally (DISY),5.43,yes,no
+CY-PARL-2021,Cyprus,2021-05-30,parliament,EOPaOD,7,7,Democratic Rally (DISY),25.91,AKEL,23.6,Democratic Party,12.59,2.314,Democratic Rally (DISY),5.43,yes,no
+CY-PARL-2021,Cyprus,2021-05-30,parliament,EOPaOD,30,6,Democratic Rally (DISY),27.03,AKEL,24.43,Democratic Party,13.38,2.6,Democratic Rally (DISY),5.43,yes,no
+CY-PARL-2021,Cyprus,2021-05-30,parliament,EOPaOD,60,3,Democratic Rally (DISY),25.23,AKEL,21.93,Democratic Party,13.3,3.3,Democratic Rally (DISY),5.43,yes,no
+BG-PARL-2021-07,Bulgaria,2021-07-11,parliament,EOPaOD,1,8,GERB,21.66,There Is Such a People (ITN),21.43,Socialist Party (BSP),16.7,0.237,There Is Such a People (ITN),-0.57,no,no
+BG-PARL-2021-07,Bulgaria,2021-07-11,parliament,EOPaOD,7,5,GERB,22.22,There Is Such a People (ITN),21.2,Socialist Party (BSP),17.66,1.02,There Is Such a People (ITN),-0.57,no,no
+BG-PARL-2021-07,Bulgaria,2021-07-11,parliament,EOPaOD,30,3,GERB,22.6,There Is Such a People (ITN),19.63,Socialist Party (BSP),17.23,2.967,There Is Such a People (ITN),-0.57,no,no
+NO-PARL-2021,Norway,2021-09-13,parliament,EOPaOD,1,6,Labour Party,24.93,Conservative Party,18.8,Centre Party,13.0,6.133,Labour Party,5.9,yes,no
+NO-PARL-2021,Norway,2021-09-13,parliament,EOPaOD,7,5,Labour Party,23.44,Conservative Party,19.86,Centre Party,12.9,3.58,Labour Party,5.9,yes,no
+NO-PARL-2021,Norway,2021-09-13,parliament,EOPaOD,30,5,Labour Party,24.02,Conservative Party,20.04,Centre Party,16.58,3.98,Labour Party,5.9,yes,no
+NO-PARL-2021,Norway,2021-09-13,parliament,EOPaOD,60,3,Labour Party,23.37,Conservative Party,20.2,Centre Party,18.43,3.167,Labour Party,5.9,yes,no
+NO-PARL-2021,Norway,2021-09-13,parliament,EOPaOD,90,6,Labour Party,24.33,Conservative Party,21.55,Centre Party,17.77,2.783,Labour Party,5.9,yes,no
+IS-PARL-2021,Iceland,2021-09-25,parliament,EOPaOD,1,4,Independence Party,20.92,Progressive Party,13.27,Social Democratic Alliance,13.25,7.65,Independence Party,7.1,yes,no
+IS-PARL-2021,Iceland,2021-09-25,parliament,EOPaOD,7,4,Independence Party,21.65,Progressive Party,13.12,Social Democratic Alliance,12.85,8.525,Independence Party,7.1,yes,no
+IS-PARL-2021,Iceland,2021-09-25,parliament,EOPaOD,30,3,Independence Party,23.93,Left-Green Movement,13.07,Progressive Party,11.83,10.867,Independence Party,7.1,yes,no
+DE-PARL-2021,Germany,2021-09-26,parliament,EOPaOD,1,10,SPD,25.5,CDU/CSU,22.3,Greens,15.65,3.2,SPD,1.67,yes,yes
+DE-PARL-2021,Germany,2021-09-26,parliament,EOPaOD,7,10,SPD,25.9,CDU/CSU,21.7,Greens,15.95,4.2,SPD,1.67,yes,no
+DE-PARL-2021,Germany,2021-09-26,parliament,EOPaOD,30,8,CDU/CSU,23.69,SPD,21.69,Greens,17.44,2.0,SPD,-1.67,no,yes
+DE-PARL-2021,Germany,2021-09-26,parliament,EOPaOD,60,7,CDU/CSU,28.29,Greens,18.86,SPD,15.93,9.429,SPD,-1.67,no,yes
+DE-PARL-2021,Germany,2021-09-26,parliament,EOPaOD,90,8,CDU/CSU,27.81,Greens,19.81,SPD,16.12,8.0,SPD,-1.67,no,no
+CZ-PARL-2021,Czechia,2021-10-09,parliament,EOPaOD,1,3,ANO,26.87,SPOLU,22.03,Pirates and Mayors (joint list of 2021),19.23,4.833,SPOLU,-0.66,no,no
+CZ-PARL-2021,Czechia,2021-10-09,parliament,EOPaOD,7,4,ANO,27.0,SPOLU,22.7,Pirates and Mayors (joint list of 2021),18.75,4.3,SPOLU,-0.66,no,no
+BG-PARL-2021-11,Bulgaria,2021-11-14,parliament,Wikipedia,1,11,GERB–SDS,23.87,BSP for Bulgaria,15.53,We Continue the Change (PP),14.85,8.345,We Continue the Change (PP),-2.93,no,no
+BG-PARL-2021-11,Bulgaria,2021-11-14,parliament,Wikipedia,7,7,GERB–SDS,23.79,BSP for Bulgaria,16.01,There Is Such a People (ITN),14.04,7.771,We Continue the Change (PP),-2.93,no,no
+BG-PARL-2021-11,Bulgaria,2021-11-14,parliament,Wikipedia,30,6,GERB–SDS,23.45,BSP for Bulgaria,15.7,There Is Such a People (ITN),14.48,7.75,We Continue the Change (PP),-2.93,no,no
+BG-PRES-2021,Bulgaria,2021-11-14,president,Wikipedia,1,10,Rumen Radev,48.35,Anastas Gerdzhikov,25.8,Mustafa Karadayi,9.04,22.55,Rumen Radev,26.59,yes,no
+BG-PRES-2021,Bulgaria,2021-11-14,president,Wikipedia,7,6,Rumen Radev,48.97,Anastas Gerdzhikov,25.35,Mustafa Karadayi,8.05,23.617,Rumen Radev,26.59,yes,no
+BG-PRES-2021,Bulgaria,2021-11-14,president,Wikipedia,30,3,Rumen Radev,50.83,Anastas Gerdzhikov,25.07,Mustafa Karadayi,7.97,25.767,Rumen Radev,26.59,yes,no
+PT-PARL-2022,Portugal,2022-01-30,parliament,EOPaOD,1,5,Socialist Party (PS),35.36,Social Democratic Party (PSD),32.2,Bloc of the Left,6.44,3.16,Socialist Party (PS),14.09,yes,no
+PT-PARL-2022,Portugal,2022-01-30,parliament,EOPaOD,7,4,Socialist Party (PS),34.9,Social Democratic Party (PSD),32.8,Enough,6.9,2.1,Socialist Party (PS),14.09,yes,no
+PT-PARL-2022,Portugal,2022-01-30,parliament,EOPaOD,30,4,Socialist Party (PS),36.48,Social Democratic Party (PSD),30.68,Enough,7.1,5.8,Socialist Party (PS),14.09,yes,no
+MT-PARL-2022,Malta,2022-03-26,parliament,EOPaOD,1,3,Labour Party,54.67,Nationalist Party,43.73,,,10.933,Labour Party,13.37,yes,no
+HU-PARL-2022,Hungary,2022-04-03,parliament,EOPaOD,1,9,Fidesz–KDNP,49.26,United Opposition,43.7,Our Homeland Movement,3.76,5.556,Fidesz–KDNP,18.39,yes,no
+HU-PARL-2022,Hungary,2022-04-03,parliament,EOPaOD,7,6,Fidesz–KDNP,49.5,United Opposition,44.35,Our Homeland Movement,3.1,5.15,Fidesz–KDNP,18.39,yes,no
+HU-PARL-2022,Hungary,2022-04-03,parliament,EOPaOD,30,5,Fidesz–KDNP,49.4,United Opposition,44.4,Our Homeland Movement,3.2,5.0,Fidesz–KDNP,18.39,yes,no
+HU-PARL-2022,Hungary,2022-04-03,parliament,EOPaOD,60,4,Fidesz–KDNP,48.75,United Opposition,44.5,Our Homeland Movement,3.5,4.25,Fidesz–KDNP,18.39,yes,no
+HU-PARL-2022,Hungary,2022-04-03,parliament,EOPaOD,90,5,Fidesz–KDNP,49.2,United Opposition,45.8,Our Homeland Movement,3.67,3.4,Fidesz–KDNP,18.39,yes,no
+FR-PRES-2022,France,2022-04-10,president,EOPaOD,1,11,Emmanuel Macron,26.5,Marine Le Pen,22.61,Mélenchon,16.74,3.891,Emmanuel Macron,4.7,yes,no
+FR-PRES-2022,France,2022-04-10,president,EOPaOD,7,9,Emmanuel Macron,27.72,Marine Le Pen,20.94,Mélenchon,15.17,6.778,Emmanuel Macron,4.7,yes,no
+FR-PRES-2022,France,2022-04-10,president,EOPaOD,30,8,Emmanuel Macron,30.5,Marine Le Pen,16.62,Zemmour,12.5,13.875,Emmanuel Macron,4.7,yes,no
+FR-PRES-2022,France,2022-04-10,president,EOPaOD,60,7,Emmanuel Macron,24.14,Marine Le Pen,16.64,Pécresse,15.5,7.5,Emmanuel Macron,4.7,yes,no
+FR-PRES-2022,France,2022-04-10,president,EOPaOD,90,7,Emmanuel Macron,24.86,Marine Le Pen,16.36,Pécresse,16.0,8.5,Emmanuel Macron,4.7,yes,no
+FR-PRES-2022-R2,France,2022-04-24,"president, run-off",Wikipedia,1,11,Emmanuel Macron,55.0,Marine Le Pen,45.0,,,10.0,Emmanuel Macron,17.1,yes,no
+FR-PRES-2022-R2,France,2022-04-24,"president, run-off",Wikipedia,7,9,Emmanuel Macron,53.56,Marine Le Pen,46.44,,,7.111,Emmanuel Macron,17.1,yes,no
+SI-PARL-2022,Slovenia,2022-04-24,parliament,EOPaOD,1,3,Freedom Movement,27.4,Slovenian Democratic Party (SDS),26.57,Social Democrats (SD),8.03,0.833,Freedom Movement,10.97,yes,no
+SI-PARL-2022,Slovenia,2022-04-24,parliament,EOPaOD,7,3,Slovenian Democratic Party (SDS),25.77,Freedom Movement,24.97,Social Democrats (SD),9.8,0.8,Freedom Movement,-10.97,no,no
+SI-PARL-2022,Slovenia,2022-04-24,parliament,EOPaOD,60,3,Freedom Movement,26.2,Slovenian Democratic Party (SDS),24.77,Social Democrats (SD),9.53,1.433,Freedom Movement,10.97,yes,no
+SI-PARL-2022,Slovenia,2022-04-24,parliament,EOPaOD,90,3,Slovenian Democratic Party (SDS),25.93,Social Democrats (SD),14.4,The Left,9.53,11.533,Freedom Movement,-10.97,no,no
+FR-PARL-2022,France,2022-06-12,parliament,Wikipedia,1,7,Ensemble,26.57,NUPES,26.36,National Rally,19.21,0.214,Ensemble,0.09,yes,no
+FR-PARL-2022,France,2022-06-12,parliament,Wikipedia,7,6,Ensemble,26.75,NUPES,26.33,National Rally,20.67,0.417,Ensemble,0.09,yes,no
+FR-PARL-2022,France,2022-06-12,parliament,Wikipedia,30,4,NUPES,29.25,Ensemble,25.62,National Rally,21.88,3.625,Ensemble,-0.09,no,yes
+SE-PARL-2022,Sweden,2022-09-11,parliament,EOPaOD,1,5,Social Democrats,28.98,Sweden Democrats,20.44,Moderate Party,17.0,8.54,Social Democrats,9.79,yes,no
+SE-PARL-2022,Sweden,2022-09-11,parliament,EOPaOD,7,5,Social Democrats,29.2,Sweden Democrats,20.46,Moderate Party,17.18,8.74,Social Democrats,9.79,yes,no
+SE-PARL-2022,Sweden,2022-09-11,parliament,EOPaOD,60,3,Social Democrats,31.17,Moderate Party,19.7,Sweden Democrats,16.77,11.467,Social Democrats,9.79,yes,no
+SE-PARL-2022,Sweden,2022-09-11,parliament,EOPaOD,90,3,Social Democrats,31.47,Moderate Party,21.6,Sweden Democrats,17.3,9.867,Social Democrats,9.79,yes,no
+IT-PARL-2022,Italy,2022-09-25,parliament,EOPaOD,1,20,Brothers of Italy,24.91,Democratic Party and allies (PD–IDP),21.45,Five Star Movement,13.44,3.46,Brothers of Italy,6.93,yes,no
+IT-PARL-2022,Italy,2022-09-25,parliament,EOPaOD,7,21,Brothers of Italy,24.8,Democratic Party and allies (PD–IDP),21.46,Five Star Movement,13.46,3.343,Brothers of Italy,6.93,yes,no
+IT-PARL-2022,Italy,2022-09-25,parliament,EOPaOD,30,12,Brothers of Italy,23.83,Democratic Party and allies (PD–IDP),23.39,North League,13.62,0.442,Brothers of Italy,6.93,yes,no
+IT-PARL-2022,Italy,2022-09-25,parliament,EOPaOD,60,9,Democratic Party and allies (PD–IDP),23.7,Brothers of Italy,23.43,North League,14.48,0.267,Brothers of Italy,-6.93,no,yes
+IT-PARL-2022,Italy,2022-09-25,parliament,EOPaOD,90,8,Democratic Party and allies (PD–IDP),22.71,Brothers of Italy,22.66,North League,15.39,0.05,Brothers of Italy,-6.93,no,yes
+BG-PARL-2022,Bulgaria,2022-10-02,parliament,EOPaOD,1,7,GERB,25.93,We Continue the Change (PP),17.16,Movement for Rights and Freedoms,11.4,8.771,GERB,4.96,yes,no
+BG-PARL-2022,Bulgaria,2022-10-02,parliament,EOPaOD,7,6,GERB,25.58,We Continue the Change (PP),17.82,Socialist Party (BSP),11.25,7.767,GERB,4.96,yes,no
+AT-PRES-2022,Austria,2022-10-09,president,Wikipedia,1,3,Alexander Van der Bellen,54.17,Walter Rosenkranz,15.5,Dominik Wlazny,9.83,38.667,Alexander Van der Bellen,39.01,yes,no
+AT-PRES-2022,Austria,2022-10-09,president,Wikipedia,7,3,Alexander Van der Bellen,57.67,Walter Rosenkranz,15.0,Tassilo Wallentin,8.33,42.667,Alexander Van der Bellen,39.01,yes,no
+DK-PARL-2022,Denmark,2022-11-01,parliament,EOPaOD,1,4,Social Democrats,25.9,Venstre,12.5,Moderates,9.18,13.4,Social Democrats,14.18,yes,no
+DK-PARL-2022,Denmark,2022-11-01,parliament,EOPaOD,7,4,Social Democrats,27.0,Venstre,13.0,Moderates,8.45,14.0,Social Democrats,14.18,yes,no
+SI-PRES-2022-R2,Slovenia,2022-11-13,"president, run-off",Wikipedia,1,3,Nataša Pirc Musar,53.62,Anže Logar,46.38,,,7.247,Nataša Pirc Musar,7.78,yes,no
+CZ-PRES-2023,Czechia,2023-01-14,president,Wikipedia,1,4,Petr Pavel,27.88,Andrej Babiš,27.38,Danuše Nerudová,23.0,0.5,Petr Pavel,0.41,yes,no
+CZ-PRES-2023,Czechia,2023-01-14,president,Wikipedia,7,4,Andrej Babiš,28.25,Petr Pavel,26.92,Danuše Nerudová,23.6,1.325,Petr Pavel,-0.41,no,no
+CZ-PRES-2023,Czechia,2023-01-14,president,Wikipedia,30,3,Andrej Babiš,28.77,Danuše Nerudová,26.5,Petr Pavel,23.93,2.267,Petr Pavel,-0.41,no,no
+CZ-PRES-2023-R2,Czechia,2023-01-28,"president, run-off",Wikipedia,1,4,Petr Pavel,58.14,Andrej Babiš,41.86,,,16.271,Petr Pavel,16.65,yes,no
+CY-PRES-2023,Cyprus,2023-02-05,president,Wikipedia,1,9,Nikos Christodoulides,34.28,Averof Neofytou,24.54,Andreas Mavroyiannis,24.44,9.739,Nikos Christodoulides,2.45,yes,no
+CY-PRES-2023,Cyprus,2023-02-05,president,Wikipedia,7,9,Nikos Christodoulides,34.28,Averof Neofytou,24.54,Andreas Mavroyiannis,24.44,9.739,Nikos Christodoulides,2.45,yes,no
+CY-PRES-2023,Cyprus,2023-02-05,president,Wikipedia,60,5,Nikos Christodoulides,38.74,Averof Neofytou,22.04,Andreas Mavroyiannis,21.02,16.694,Nikos Christodoulides,2.45,yes,no
+CY-PRES-2023,Cyprus,2023-02-05,president,Wikipedia,90,4,Nikos Christodoulides,42.38,Averof Neofytou,21.73,Andreas Mavroyiannis,18.82,20.645,Nikos Christodoulides,2.45,yes,no
+EE-PARL-2023,Estonia,2023-03-05,parliament,EOPaOD,1,4,Reform Party,26.95,Conservative People's Party (EKRE),19.08,Centre Party,17.12,7.875,Reform Party,15.1,yes,no
+EE-PARL-2023,Estonia,2023-03-05,parliament,EOPaOD,30,3,Reform Party,28.4,Conservative People's Party (EKRE),21.87,Centre Party,17.17,6.533,Reform Party,15.1,yes,no
+BG-PARL-2023,Bulgaria,2023-04-02,parliament,EOPaOD,1,4,GERB,25.25,We Continue the Change – Democratic Bulgaria (PP–DB),25.15,Movement for Rights and Freedoms,13.62,0.1,GERB,1.85,yes,no
+BG-PARL-2023,Bulgaria,2023-04-02,parliament,EOPaOD,7,4,GERB,25.25,We Continue the Change – Democratic Bulgaria (PP–DB),25.15,Movement for Rights and Freedoms,13.62,0.1,GERB,1.85,yes,no
+BG-PARL-2023,Bulgaria,2023-04-02,parliament,EOPaOD,30,5,GERB,26.1,We Continue the Change – Democratic Bulgaria (PP–DB),25.64,Movement for Rights and Freedoms,12.62,0.46,GERB,1.85,yes,no
+GR-PARL-2023-05,Greece,2023-05-21,parliament,EOPaOD,1,10,New Democracy,36.53,SYRIZA,29.43,Panhellenic Socialist Movement,9.73,7.1,New Democracy,20.72,yes,no
+GR-PARL-2023-05,Greece,2023-05-21,parliament,EOPaOD,7,9,New Democracy,36.2,SYRIZA,29.39,Panhellenic Socialist Movement,10.19,6.811,New Democracy,20.72,yes,no
+GR-PARL-2023-05,Greece,2023-05-21,parliament,EOPaOD,30,4,New Democracy,34.7,SYRIZA,29.1,Panhellenic Socialist Movement,11.45,5.6,New Democracy,20.72,yes,no
+GR-PARL-2023-05,Greece,2023-05-21,parliament,EOPaOD,60,8,New Democracy,33.96,SYRIZA,29.4,Panhellenic Socialist Movement,11.19,4.563,New Democracy,20.72,yes,no
+GR-PARL-2023-05,Greece,2023-05-21,parliament,EOPaOD,90,4,New Democracy,37.67,SYRIZA,29.28,Panhellenic Socialist Movement,11.25,8.4,New Democracy,20.72,yes,no
+GR-PARL-2023-06,Greece,2023-06-25,parliament,EOPaOD,1,10,New Democracy,41.76,SYRIZA,19.68,Panhellenic Socialist Movement,11.82,22.08,New Democracy,22.73,yes,no
+GR-PARL-2023-06,Greece,2023-06-25,parliament,EOPaOD,7,7,New Democracy,42.24,SYRIZA,19.7,Panhellenic Socialist Movement,11.69,22.543,New Democracy,22.73,yes,no
+ES-PARL-2023,Spain,2023-07-23,parliament,Wikipedia,1,23,People's Party (PP),34.14,Socialist Party (PSOE),28.47,Sumar,13.3,5.67,People's Party (PP),1.38,yes,no
+ES-PARL-2023,Spain,2023-07-23,parliament,Wikipedia,7,21,People's Party (PP),34.25,Socialist Party (PSOE),28.28,Sumar,13.11,5.971,People's Party (PP),1.38,yes,no
+ES-PARL-2023,Spain,2023-07-23,parliament,Wikipedia,30,16,People's Party (PP),33.45,Socialist Party (PSOE),26.75,Voice,13.94,6.7,People's Party (PP),1.38,yes,no
+ES-PARL-2023,Spain,2023-07-23,parliament,Wikipedia,60,6,People's Party (PP),30.07,Socialist Party (PSOE),25.9,Sumar,15.98,4.167,People's Party (PP),1.38,yes,no
+ES-PARL-2023,Spain,2023-07-23,parliament,Wikipedia,90,9,People's Party (PP),30.44,Socialist Party (PSOE),24.59,Sumar,15.93,5.856,People's Party (PP),1.38,yes,no
+SK-PARL-2023,Slovakia,2023-09-30,parliament,Wikipedia,1,7,Smer,20.36,Progressive Slovakia,17.8,Hlas,12.99,2.557,Smer,4.99,yes,no
+SK-PARL-2023,Slovakia,2023-09-30,parliament,Wikipedia,7,6,Smer,21.2,Progressive Slovakia,16.8,Hlas,13.67,4.4,Smer,4.99,yes,no
+SK-PARL-2023,Slovakia,2023-09-30,parliament,Wikipedia,30,6,Smer,20.75,Progressive Slovakia,16.22,Hlas,13.07,4.533,Smer,4.99,yes,no
+SK-PARL-2023,Slovakia,2023-09-30,parliament,Wikipedia,60,6,Smer,20.15,Progressive Slovakia,15.18,Hlas,14.37,4.967,Smer,4.99,yes,no
+SK-PARL-2023,Slovakia,2023-09-30,parliament,Wikipedia,90,3,Smer,18.63,Hlas,15.07,Progressive Slovakia,13.53,3.567,Smer,4.99,yes,no
+PL-PARL-2023,Poland,2023-10-15,parliament,Wikipedia,1,13,Law and Justice (PiS),36.17,Civic Coalition (KO),29.81,Third Way (Trzecia Droga: PSL with Poland 2050),10.72,6.361,Law and Justice (PiS),4.68,yes,no
+PL-PARL-2023,Poland,2023-10-15,parliament,Wikipedia,7,10,Law and Justice (PiS),36.16,Civic Coalition (KO),30.61,Third Way (Trzecia Droga: PSL with Poland 2050),10.39,5.545,Law and Justice (PiS),4.68,yes,no
+PL-PARL-2023,Poland,2023-10-15,parliament,Wikipedia,30,12,Law and Justice (PiS),39.06,Civic Coalition (KO),30.59,Confederation (Konfederacja),10.75,8.477,Law and Justice (PiS),4.68,yes,no
+PL-PARL-2023,Poland,2023-10-15,parliament,Wikipedia,60,5,Law and Justice (PiS),36.6,Civic Coalition (KO),29.36,Confederation (Konfederacja),12.89,7.235,Law and Justice (PiS),4.68,yes,yes
+PL-PARL-2023,Poland,2023-10-15,parliament,Wikipedia,90,9,Law and Justice (PiS),35.6,Civic Coalition (KO),31.03,Confederation (Konfederacja),14.26,4.565,Law and Justice (PiS),4.68,yes,yes
+NL-PARL-2023,Netherlands,2023-11-22,parliament,Wikipedia,1,3,VVD,18.0,New Social Contract (NSC),16.44,GroenLinks–PvdA,15.33,1.556,Party for Freedom (PVV),-8.25,no,no
+NL-PARL-2023,Netherlands,2023-11-22,parliament,Wikipedia,7,3,New Social Contract (NSC),18.44,VVD,18.0,GroenLinks–PvdA,15.78,0.444,Party for Freedom (PVV),-10.61,no,no
+NL-PARL-2023,Netherlands,2023-11-22,parliament,Wikipedia,30,3,,18.0,,18.0,,15.56,0.0,Party for Freedom (PVV),,,no
+NL-PARL-2023,Netherlands,2023-11-22,parliament,Wikipedia,60,3,New Social Contract (NSC),18.44,VVD,17.11,GroenLinks–PvdA,15.56,1.333,Party for Freedom (PVV),-10.61,no,no
+FI-PRES-2024,Finland,2024-01-28,president,Wikipedia,1,4,Alexander Stubb,25.87,Pekka Haavisto,23.8,Jussi Halla-aho,16.96,2.065,Alexander Stubb,1.41,yes,no
+FI-PRES-2024,Finland,2024-01-28,president,Wikipedia,30,3,Alexander Stubb,26.52,Pekka Haavisto,25.4,Jussi Halla-aho,13.63,1.116,Alexander Stubb,1.41,yes,no
+FI-PRES-2024-R2,Finland,2024-02-11,"president, run-off",Wikipedia,1,3,Alexander Stubb,53.67,Pekka Haavisto,46.33,,,7.333,Alexander Stubb,3.24,yes,no
+PT-PARL-2024,Portugal,2024-03-10,parliament,Wikipedia,1,6,Democratic Alliance (AD),31.82,Socialist Party (PS),28.68,Enough,16.62,3.133,Democratic Alliance (AD),0.85,yes,no
+PT-PARL-2024,Portugal,2024-03-10,parliament,Wikipedia,7,6,Democratic Alliance (AD),30.67,Socialist Party (PS),28.42,Enough,17.93,2.25,Democratic Alliance (AD),0.85,yes,no
+PT-PARL-2024,Portugal,2024-03-10,parliament,Wikipedia,30,4,Socialist Party (PS),30.15,Democratic Alliance (AD),27.68,Enough,18.9,2.475,Democratic Alliance (AD),-0.85,no,no
+PT-PARL-2024,Portugal,2024-03-10,parliament,Wikipedia,60,3,Socialist Party (PS),29.97,Democratic Alliance (AD),27.67,Enough,14.97,2.3,Democratic Alliance (AD),-0.85,no,yes
+PT-PARL-2024,Portugal,2024-03-10,parliament,Wikipedia,90,3,Democratic Alliance (AD),30.5,Socialist Party (PS),28.97,Enough,16.47,1.533,Democratic Alliance (AD),0.85,yes,yes
+SK-PRES-2024,Slovakia,2024-03-23,president,Wikipedia,1,5,Peter Pellegrini,35.18,Ivan Korčok,34.84,Štefan Harabin,13.04,0.34,Ivan Korčok,-5.49,no,no
+SK-PRES-2024,Slovakia,2024-03-23,president,Wikipedia,7,3,Peter Pellegrini,35.63,Ivan Korčok,33.83,Štefan Harabin,11.43,1.8,Ivan Korčok,-5.49,no,no
+SK-PRES-2024-R2,Slovakia,2024-04-06,"president, run-off",Wikipedia,1,5,Ivan Korčok,50.98,Peter Pellegrini,49.02,,,1.956,Peter Pellegrini,-6.24,no,no
+IS-PRES-2024,Iceland,2024-06-01,president,Wikipedia,1,3,Katrín Jakobsdóttir,24.45,Halla Hrund Logadóttir,19.0,Halla Tómasdóttir,18.72,5.454,Halla Tómasdóttir,-8.96,no,no
+IS-PRES-2024,Iceland,2024-06-01,president,Wikipedia,7,4,Katrín Jakobsdóttir,24.56,Halla Hrund Logadóttir,21.2,Baldur Þórhallsson,19.14,3.366,Halla Tómasdóttir,-8.96,no,no
+IS-PRES-2024,Iceland,2024-06-01,president,Wikipedia,30,4,Katrín Jakobsdóttir,26.19,Halla Hrund Logadóttir,24.65,Baldur Þórhallsson,24.55,1.537,Halla Tómasdóttir,-8.96,no,no
+BG-PARL-2024-06,Bulgaria,2024-06-09,parliament,Wikipedia,1,6,GERB–SDS,26.75,We Continue the Change – Democratic Bulgaria (PP–DB),15.47,Revival,14.48,11.283,GERB–SDS,7.43,yes,no
+BG-PARL-2024-06,Bulgaria,2024-06-09,parliament,Wikipedia,7,3,GERB–SDS,26.73,Revival,15.27,We Continue the Change – Democratic Bulgaria (PP–DB),15.07,11.467,GERB–SDS,7.43,yes,no
+BG-PARL-2024-06,Bulgaria,2024-06-09,parliament,Wikipedia,30,3,GERB–SDS,25.6,We Continue the Change – Democratic Bulgaria (PP–DB),16.47,Movement for Rights and Freedoms,14.9,9.133,GERB–SDS,7.43,yes,no
+BG-PARL-2024-06,Bulgaria,2024-06-09,parliament,Wikipedia,90,3,GERB–SDS,27.1,We Continue the Change – Democratic Bulgaria (PP–DB),20.9,Movement for Rights and Freedoms,13.57,6.2,GERB–SDS,7.43,yes,no
+FR-PARL-2024,France,2024-06-30,parliament,Wikipedia,1,7,National Rally and allies,36.0,New Popular Front,28.21,Ensemble,20.36,7.786,National Rally and allies,5.0,yes,yes
+FR-PARL-2024,France,2024-06-30,parliament,Wikipedia,7,7,National Rally and allies,34.5,New Popular Front,28.07,Ensemble,20.0,6.429,National Rally and allies,5.0,yes,yes
+GB-PARL-2024,Great Britain,2024-07-04,parliament,Wikipedia,1,19,Labour,39.95,Conservatives,20.37,Brexit Party,16.32,19.579,Labour,10.28,yes,no
+GB-PARL-2024,Great Britain,2024-07-04,parliament,Wikipedia,7,19,Labour,40.21,Conservatives,19.58,Brexit Party,16.89,20.632,Labour,10.28,yes,no
+GB-PARL-2024,Great Britain,2024-07-04,parliament,Wikipedia,30,17,Labour,44.18,Conservatives,23.65,Brexit Party,11.18,20.529,Labour,10.28,yes,no
+GB-PARL-2024,Great Britain,2024-07-04,parliament,Wikipedia,60,12,Labour,43.42,Conservatives,23.5,Brexit Party,12.33,19.917,Labour,10.28,yes,no
+GB-PARL-2024,Great Britain,2024-07-04,parliament,Wikipedia,90,11,Labour,43.55,Conservatives,24.27,Brexit Party,12.0,19.273,Labour,10.28,yes,no
+AT-PARL-2024,Austria,2024-09-29,parliament,Wikipedia,1,7,Freedom Party (FPÖ),27.14,People's Party (ÖVP),24.57,Social Democrats (SPÖ),20.86,2.571,Freedom Party (FPÖ),2.58,yes,no
+AT-PARL-2024,Austria,2024-09-29,parliament,Wikipedia,7,8,Freedom Party (FPÖ),27.38,People's Party (ÖVP),24.38,Social Democrats (SPÖ),20.62,3.0,Freedom Party (FPÖ),2.58,yes,no
+AT-PARL-2024,Austria,2024-09-29,parliament,Wikipedia,30,3,Freedom Party (FPÖ),27.0,People's Party (ÖVP),24.0,Social Democrats (SPÖ),20.67,3.0,Freedom Party (FPÖ),2.58,yes,no
+AT-PARL-2024,Austria,2024-09-29,parliament,Wikipedia,60,5,Freedom Party (FPÖ),27.0,People's Party (ÖVP),23.2,Social Democrats (SPÖ),22.0,3.8,Freedom Party (FPÖ),2.58,yes,no
+AT-PARL-2024,Austria,2024-09-29,parliament,Wikipedia,90,3,Freedom Party (FPÖ),27.0,People's Party (ÖVP),23.67,Social Democrats (SPÖ),21.0,3.333,Freedom Party (FPÖ),2.58,yes,no
+GE-PARL-2024,Georgia,2024-10-26,parliament,Wikipedia,1,3,Georgian Dream,43.07,Unity – National Movement,16.47,Coalition for Change,14.0,26.6,Georgian Dream,42.9,yes,no
+GE-PARL-2024,Georgia,2024-10-26,parliament,Wikipedia,7,3,Georgian Dream,42.83,Unity – National Movement,15.53,Coalition for Change,13.77,27.3,Georgian Dream,42.9,yes,no
+BG-PARL-2024-10,Bulgaria,2024-10-27,parliament,Wikipedia,1,7,GERB–SDS,26.39,We Continue the Change – Democratic Bulgaria (PP–DB),15.01,Revival,14.79,11.371,GERB–SDS,11.77,yes,no
+BG-PARL-2024-10,Bulgaria,2024-10-27,parliament,Wikipedia,7,4,GERB–SDS,26.52,We Continue the Change – Democratic Bulgaria (PP–DB),15.42,Revival,15.25,11.1,GERB–SDS,11.77,yes,no
+IE-PARL-2024,Ireland,2024-11-29,parliament,Wikipedia,1,4,Fine Gael,21.0,Fianna Fáil,20.5,Sinn Féin,19.5,0.5,Fianna Fáil,-1.06,no,no
+IE-PARL-2024,Ireland,2024-11-29,parliament,Wikipedia,7,4,Fine Gael,24.0,Fianna Fáil,20.0,Sinn Féin,18.25,4.0,Fianna Fáil,-1.06,no,no
+IE-PARL-2024,Ireland,2024-11-29,parliament,Wikipedia,60,3,Fine Gael,24.67,Fianna Fáil,19.0,Sinn Féin,18.67,5.667,Fianna Fáil,-1.06,no,no
+IS-PARL-2024,Iceland,2024-11-30,parliament,Wikipedia,1,3,Social Democratic Alliance,20.4,Viðreisn,20.33,Independence Party,14.03,0.067,Social Democratic Alliance,1.39,yes,no
+IS-PARL-2024,Iceland,2024-11-30,parliament,Wikipedia,7,3,Social Democratic Alliance,20.4,Viðreisn,20.33,Independence Party,14.03,0.067,Social Democratic Alliance,1.39,yes,no
+RO-PARL-2024,Romania,2024-12-01,parliament,Wikipedia,1,3,Social Democratic Party (PSD),27.83,Alliance for the Union of Romanians (AUR),19.7,National Liberal Party (PNL),16.53,8.133,Social Democratic Party (PSD),3.95,yes,no
+RO-PARL-2024,Romania,2024-12-01,parliament,Wikipedia,7,3,Social Democratic Party (PSD),31.37,National Liberal Party (PNL),18.73,Alliance for the Union of Romanians (AUR),17.23,12.633,Social Democratic Party (PSD),3.95,yes,no
+DE-PARL-2025,Germany,2025-02-23,parliament,Wikipedia,1,11,CDU/CSU,30.09,AfD,20.36,SPD,15.18,9.727,CDU/CSU,7.72,yes,no
+DE-PARL-2025,Germany,2025-02-23,parliament,Wikipedia,7,12,CDU/CSU,29.92,AfD,20.75,SPD,15.21,9.167,CDU/CSU,7.72,yes,no
+DE-PARL-2025,Germany,2025-02-23,parliament,Wikipedia,30,8,CDU/CSU,30.25,AfD,20.06,SPD,16.19,10.188,CDU/CSU,7.72,yes,no
+DE-PARL-2025,Germany,2025-02-23,parliament,Wikipedia,60,7,CDU/CSU,31.71,AfD,18.5,SPD,16.29,13.214,CDU/CSU,7.72,yes,no
+DE-PARL-2025,Germany,2025-02-23,parliament,Wikipedia,90,7,CDU/CSU,33.43,AfD,18.36,SPD,14.86,15.071,CDU/CSU,7.72,yes,no
+RO-PRES-2025,Romania,2025-05-04,president,Wikipedia,1,8,George Simion,30.26,Nicușor Dan,23.18,Crin Antonescu,21.88,7.087,George Simion,19.97,yes,no
+RO-PRES-2025,Romania,2025-05-04,president,Wikipedia,7,9,George Simion,30.62,Nicușor Dan,22.11,Crin Antonescu,20.69,8.511,George Simion,19.97,yes,no
+RO-PRES-2025,Romania,2025-05-04,president,Wikipedia,30,7,George Simion,32.34,Nicușor Dan,19.39,Crin Antonescu,18.86,12.957,George Simion,19.97,yes,no
+PL-PRES-2025,Poland,2025-05-18,president,Wikipedia,1,9,Rafał Trzaskowski,32.84,Karol Nawrocki,27.37,Slawomir Mentzen,12.72,5.465,Rafał Trzaskowski,1.82,yes,no
+PL-PRES-2025,Poland,2025-05-18,president,Wikipedia,7,5,Rafał Trzaskowski,33.81,Karol Nawrocki,26.02,Slawomir Mentzen,14.43,7.792,Rafał Trzaskowski,1.82,yes,no
+PL-PRES-2025,Poland,2025-05-18,president,Wikipedia,30,8,Rafał Trzaskowski,35.7,Karol Nawrocki,25.55,Slawomir Mentzen,16.93,10.142,Rafał Trzaskowski,1.82,yes,no
+PL-PRES-2025,Poland,2025-05-18,president,Wikipedia,60,8,Rafał Trzaskowski,37.6,Karol Nawrocki,23.67,Slawomir Mentzen,20.28,13.937,Rafał Trzaskowski,1.82,yes,no
+PL-PRES-2025,Poland,2025-05-18,president,Wikipedia,90,5,Rafał Trzaskowski,38.18,Karol Nawrocki,26.43,Slawomir Mentzen,14.17,11.758,Rafał Trzaskowski,1.82,yes,no
+PT-PARL-2025,Portugal,2025-05-18,parliament,Wikipedia,1,6,Democratic Alliance (AD),31.45,Socialist Party (PS),25.88,Enough,18.38,5.567,Democratic Alliance (AD),8.95,yes,no
+PT-PARL-2025,Portugal,2025-05-18,parliament,Wikipedia,7,6,Democratic Alliance (AD),31.53,Socialist Party (PS),26.75,Enough,17.5,4.783,Democratic Alliance (AD),8.95,yes,no
+PT-PARL-2025,Portugal,2025-05-18,parliament,Wikipedia,30,5,Democratic Alliance (AD),31.02,Socialist Party (PS),28.34,Enough,17.04,2.68,Democratic Alliance (AD),8.95,yes,no
+PT-PARL-2025,Portugal,2025-05-18,parliament,Wikipedia,60,5,Democratic Alliance (AD),31.06,Socialist Party (PS),28.68,Enough,16.4,2.38,Democratic Alliance (AD),8.95,yes,no
+RO-PRES-2025-R2,Romania,2025-05-18,"president, run-off",Wikipedia,1,6,George Simion,50.95,Nicușor Dan,49.05,,,1.891,Nicușor Dan,-7.2,no,no
+PL-PRES-2025-R2,Poland,2025-06-01,"president, run-off",Wikipedia,1,9,Rafał Trzaskowski,50.35,Karol Nawrocki,49.65,,,0.709,Karol Nawrocki,-1.78,no,no
+NO-PARL-2025,Norway,2025-09-08,parliament,Wikipedia,1,6,Labour Party,26.95,Progress Party,20.65,Conservative Party,14.08,6.3,Labour Party,4.17,yes,no
+NO-PARL-2025,Norway,2025-09-08,parliament,Wikipedia,7,5,Labour Party,27.08,Progress Party,21.12,Conservative Party,15.4,5.96,Labour Party,4.17,yes,no
+NO-PARL-2025,Norway,2025-09-08,parliament,Wikipedia,60,3,Labour Party,27.67,Progress Party,21.53,Conservative Party,14.83,6.133,Labour Party,4.17,yes,no
+NO-PARL-2025,Norway,2025-09-08,parliament,Wikipedia,90,4,Labour Party,29.12,Progress Party,20.3,Conservative Party,16.65,8.825,Labour Party,4.17,yes,no
+MD-PARL-2025,Moldova,2025-09-28,parliament,Wikipedia,1,3,Party of Action and Solidarity (PAS),43.93,Patriotic Electoral Bloc,26.5,Our Party,9.5,17.433,Party of Action and Solidarity (PAS),26.0,yes,no
+CZ-PARL-2025,Czechia,2025-10-04,parliament,Wikipedia,1,7,ANO,31.86,SPOLU,19.21,Freedom and Direct Democracy ,11.99,12.643,ANO,11.16,yes,no
+CZ-PARL-2025,Czechia,2025-10-04,parliament,Wikipedia,7,6,ANO,31.77,SPOLU,19.33,Freedom and Direct Democracy ,12.25,12.433,ANO,11.16,yes,no
+CZ-PARL-2025,Czechia,2025-10-04,parliament,Wikipedia,30,5,ANO,32.0,SPOLU,19.56,Freedom and Direct Democracy ,12.72,12.44,ANO,11.16,yes,no
+CZ-PARL-2025,Czechia,2025-10-04,parliament,Wikipedia,60,3,ANO,33.13,SPOLU,20.73,Freedom and Direct Democracy ,13.07,12.4,ANO,11.16,yes,no
+CZ-PARL-2025,Czechia,2025-10-04,parliament,Wikipedia,90,4,ANO,32.88,SPOLU,20.48,Freedom and Direct Democracy ,12.48,12.4,ANO,11.16,yes,no
+IE-PRES-2025,Ireland,2025-10-24,president,Wikipedia,1,3,Catherine Connolly,53.6,Heather Humphreys,31.92,Jim Gavin,13.97,21.678,Catherine Connolly,33.9,yes,no
+IE-PRES-2025,Ireland,2025-10-24,president,Wikipedia,7,3,Catherine Connolly,51.47,Heather Humphreys,32.78,Jim Gavin,15.23,18.684,Catherine Connolly,33.9,yes,no
+NL-PARL-2025,Netherlands,2025-10-29,parliament,Wikipedia,1,3,Party for Freedom (PVV),19.78,GroenLinks–PvdA,16.0,Christian Democrats (CDA),14.44,3.778,D66,-0.28,no,no
+NL-PARL-2025,Netherlands,2025-10-29,parliament,Wikipedia,7,3,Party for Freedom (PVV),20.22,Christian Democrats (CDA),16.0,GroenLinks–PvdA,15.78,4.222,D66,-0.28,no,no
+NL-PARL-2025,Netherlands,2025-10-29,parliament,Wikipedia,90,3,Party for Freedom (PVV),19.11,GroenLinks–PvdA,17.78,Christian Democrats (CDA),15.11,1.333,D66,-0.28,no,no
+PT-PRES-2026,Portugal,2026-01-18,president,Wikipedia,1,5,André Ventura,22.74,António José Seguro,21.48,Joao Cotrim de Figueiredo,18.5,1.26,António José Seguro,-7.59,no,no
+PT-PRES-2026,Portugal,2026-01-18,president,Wikipedia,7,3,André Ventura,22.8,António José Seguro,20.2,Joao Cotrim de Figueiredo,17.83,2.6,António José Seguro,-7.59,no,no
+PT-PRES-2026,Portugal,2026-01-18,president,Wikipedia,30,5,André Ventura,20.58,Luís Marques Mendes,20.3,Henrique Gouveia e Melo,17.52,0.28,António José Seguro,-7.59,no,no
+PT-PRES-2026,Portugal,2026-01-18,president,Wikipedia,60,3,Henrique Gouveia e Melo,22.67,Luís Marques Mendes,21.13,André Ventura,20.43,1.533,António José Seguro,-18.79,no,no
+PT-PRES-2026-R2,Portugal,2026-02-08,"president, run-off",Wikipedia,1,5,António José Seguro,68.08,André Ventura,31.92,,,36.167,António José Seguro,33.68,yes,no
+PT-PRES-2026-R2,Portugal,2026-02-08,"president, run-off",Wikipedia,7,5,António José Seguro,68.56,André Ventura,31.44,,,37.121,António José Seguro,33.68,yes,no
+SI-PARL-2026,Slovenia,2026-03-22,parliament,Wikipedia,1,5,Slovenian Democratic Party (SDS),26.56,Freedom Movement,25.74,"Skupaj v Akcijo (NSi, SLS, Fokus)",8.44,0.82,Freedom Movement,-0.78,no,no
+SI-PARL-2026,Slovenia,2026-03-22,parliament,Wikipedia,7,5,Slovenian Democratic Party (SDS),28.43,Freedom Movement,23.64,Democrats (Anze Logar),8.67,4.786,Freedom Movement,-0.78,no,no
+SI-PARL-2026,Slovenia,2026-03-22,parliament,Wikipedia,30,5,Slovenian Democratic Party (SDS),27.43,Freedom Movement,21.67,Social Democrats (SD),8.41,5.76,Freedom Movement,-0.78,no,no
+SI-PARL-2026,Slovenia,2026-03-22,parliament,Wikipedia,60,3,Slovenian Democratic Party (SDS),29.8,Freedom Movement,23.42,"Skupaj v Akcijo (NSi, SLS, Fokus)",7.82,6.383,Freedom Movement,-0.78,no,no
+SI-PARL-2026,Slovenia,2026-03-22,parliament,Wikipedia,90,3,Slovenian Democratic Party (SDS),29.03,Freedom Movement,23.08,Social Democrats (SD),9.84,5.946,Freedom Movement,-0.78,no,no
+DK-PARL-2026,Denmark,2026-03-24,parliament,Wikipedia,1,5,Social Democrats,21.3,Socialist People's Party (SF),12.94,New-Liberal Alliance,10.12,8.36,Social Democrats,10.26,yes,no
+DK-PARL-2026,Denmark,2026-03-24,parliament,Wikipedia,7,4,Social Democrats,21.45,Socialist People's Party (SF),13.35,New-Liberal Alliance,10.68,8.1,Social Democrats,10.26,yes,no
+DK-PARL-2026,Denmark,2026-03-24,parliament,Wikipedia,90,3,Social Democrats,17.7,Socialist People's Party (SF),14.9,Venstre,12.17,2.8,Social Democrats,10.26,yes,no
+HU-PARL-2026,Hungary,2026-04-12,parliament,Wikipedia,1,10,Tisza,47.47,Fidesz–KDNP,42.04,Our Homeland Movement,5.45,5.43,Tisza,14.57,yes,no
+HU-PARL-2026,Hungary,2026-04-12,parliament,Wikipedia,7,8,Tisza,48.25,Fidesz–KDNP,41.5,Our Homeland Movement,5.5,6.75,Tisza,14.57,yes,no
+HU-PARL-2026,Hungary,2026-04-12,parliament,Wikipedia,30,9,Tisza,47.03,Fidesz–KDNP,40.23,Our Homeland Movement,6.06,6.8,Tisza,14.57,yes,no
+HU-PARL-2026,Hungary,2026-04-12,parliament,Wikipedia,60,8,Tisza,46.54,Fidesz–KDNP,41.71,Our Homeland Movement,4.92,4.825,Tisza,14.57,yes,no
+HU-PARL-2026,Hungary,2026-04-12,parliament,Wikipedia,90,3,Fidesz–KDNP,44.67,Tisza,43.0,Our Homeland Movement,5.33,1.667,Tisza,-14.57,no,no
+BG-PARL-2026,Bulgaria,2026-04-19,parliament,Wikipedia,1,7,Progressive Bulgaria,33.9,GERB–SDS,19.47,We Continue the Change – Democratic Bulgaria (PP–DB),11.6,14.429,Progressive Bulgaria,30.73,yes,no
+BG-PARL-2026,Bulgaria,2026-04-19,parliament,Wikipedia,7,3,Progressive Bulgaria,30.93,GERB–SDS,21.2,We Continue the Change – Democratic Bulgaria (PP–DB),11.07,9.733,Progressive Bulgaria,30.73,yes,no
+BG-PARL-2026,Bulgaria,2026-04-19,parliament,Wikipedia,30,5,Progressive Bulgaria,30.32,GERB–SDS,20.38,We Continue the Change – Democratic Bulgaria (PP–DB),12.84,9.94,Progressive Bulgaria,30.73,yes,no
+CY-PARL-2026,Cyprus,2026-05-24,parliament,Wikipedia,1,10,Democratic Rally (DISY),22.29,AKEL,20.54,National Popular Front,13.88,1.75,Democratic Rally (DISY),3.29,yes,no
+CY-PARL-2026,Cyprus,2026-05-24,parliament,Wikipedia,7,10,Democratic Rally (DISY),22.29,AKEL,20.54,National Popular Front,13.88,1.75,Democratic Rally (DISY),3.29,yes,no
+CY-PARL-2026,Cyprus,2026-05-24,parliament,Wikipedia,30,4,Democratic Rally (DISY),21.95,AKEL,21.3,National Popular Front,13.68,0.65,Democratic Rally (DISY),3.29,yes,no
+CY-PARL-2026,Cyprus,2026-05-24,parliament,Wikipedia,60,4,Democratic Rally (DISY),21.82,AKEL,21.38,National Popular Front,14.05,0.45,Democratic Rally (DISY),3.29,yes,no
+CY-PARL-2026,Cyprus,2026-05-24,parliament,Wikipedia,90,3,,22.5,,22.5,,15.17,0.0,Democratic Rally (DISY),,,no
+MT-PARL-2026,Malta,2026-05-30,parliament,Wikipedia,1,3,Labour Party,52.8,Nationalist Party,43.1,,,9.7,Labour Party,7.09,yes,no
+MT-PARL-2026,Malta,2026-05-30,parliament,Wikipedia,7,3,Labour Party,52.43,Nationalist Party,43.33,,,9.1,Labour Party,7.09,yes,no
+SE-PARL-2026,Sweden,2026-09-13,parliament,Wikipedia,1,6,Social Democrats,27.43,Sweden Democrats,19.12,Moderate Party,16.93,8.317,Social Democrats,8.17,yes,no
+SE-PARL-2026,Sweden,2026-09-13,parliament,Wikipedia,7,5,Social Democrats,27.46,Sweden Democrats,19.82,Moderate Party,17.22,7.64,Social Democrats,8.17,yes,no
+SE-PARL-2026,Sweden,2026-09-13,parliament,Wikipedia,90,3,Social Democrats,32.5,Sweden Democrats,19.07,Moderate Party,17.8,13.433,Social Democrats,8.17,yes,no
+BG-PRES-2026,Bulgaria,2026-10-25,president,Wikipedia,1,6,Iliana Iotova,45.18,Andrey Gurov,28.47,Kostadin Kostadinov,11.07,16.717,Iliana Iotova,2.81,yes,no
+BG-PRES-2026,Bulgaria,2026-10-25,president,Wikipedia,7,6,Iliana Iotova,48.13,Andrey Gurov,25.6,Kostadin Kostadinov,10.22,22.533,Iliana Iotova,2.81,yes,no
+ES-PARL-2026,Spain,2026-11-29,parliament,Wikipedia,1,25,People's Party (PP),31.05,Socialist Party (PSOE),29.24,Voice,17.76,1.804,People's Party (PP),4.07,yes,no
+ES-PARL-2026,Spain,2026-11-29,parliament,Wikipedia,7,22,People's Party (PP),30.9,Socialist Party (PSOE),28.36,Voice,18.49,2.541,People's Party (PP),4.07,yes,no
+ES-PARL-2026,Spain,2026-11-29,parliament,Wikipedia,30,11,People's Party (PP),30.6,Socialist Party (PSOE),26.97,Voice,19.55,3.627,People's Party (PP),4.07,yes,no
+ES-PARL-2026,Spain,2026-11-29,parliament,Wikipedia,60,7,People's Party (PP),33.09,Socialist Party (PSOE),26.07,Voice,18.26,7.014,People's Party (PP),4.07,yes,no
+ES-PARL-2026,Spain,2026-11-29,parliament,Wikipedia,90,5,People's Party (PP),31.7,Socialist Party (PSOE),26.32,Voice,18.28,5.38,People's Party (PP),4.07,yes,no

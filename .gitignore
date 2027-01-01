@@ -1,0 +1,12 @@
+# The polls stay on the author's computer: results are published, polls are not
+/archive/
+
+# Working material
+/docs/superpowers/
+.claude/
+.DS_Store
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
